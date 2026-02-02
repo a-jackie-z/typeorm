@@ -1,0 +1,40 @@
+{
+  "name": "@a_jackie_z/typeorm",
+  "version": "1.0.2",
+  "description": "A TypeORM wrapper with handy utilities for easier database management.",
+  "license": "MIT",
+  "author": "Sang Lu <connect.with.sang@gmail.com>",
+  "repository": {
+    "url": "https://github.com/a-jackie-z/typeorm"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "tsx lib/tests/config.ts"
+  },
+  "dependencies": {
+    "@a_jackie_z/config": "^1.1.1",
+    "reflect-metadata": "^0.2.2",
+    "pg": "^8.17.2",
+    "sqlite3": "^5.1.7",
+    "typeorm": "^0.3.28",
+    "typeorm-naming-strategies": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.9",
+    "tsup": "^8.5.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
