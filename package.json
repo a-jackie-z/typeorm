@@ -1,6 +1,6 @@
 {
   "name": "@a_jackie_z/typeorm",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "A TypeORM wrapper with handy utilities for easier database management.",
   "license": "MIT",
   "author": "Sang Lu <connect.with.sang@gmail.com>",
@@ -24,7 +24,7 @@
     "test": "tsx lib/tests/config.ts"
   },
   "dependencies": {
-    "@a_jackie_z/config": "^1.1.4",
+    "@a_jackie_z/config": "^1.1.5",
     "reflect-metadata": "^0.2.2",
     "pg": "^8.18.0",
     "sqlite3": "^5.1.7",
