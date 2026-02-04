@@ -5,7 +5,7 @@
   "license": "MIT",
   "author": "Sang Lu <connect.with.sang@gmail.com>",
   "repository": {
-    "url": "https://github.com/a-jackie-z/typeorm"
+    "url": "git+https://github.com/a-jackie-z/typeorm.git"
   },
   "type": "module",
   "main": "./dist/index.js",
