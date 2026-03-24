@@ -28,7 +28,8 @@
     "allowImportingTsExtensions": true,
     "emitDeclarationOnly": true,
     "experimentalDecorators": true,
-    "emitDecoratorMetadata": true
+    "emitDecoratorMetadata": true,
+    "ignoreDeprecations": "6.0"
   },
   "include": [
     "index.ts",
